@@ -23,6 +23,7 @@ trace_gpu_timing = false
 trace_frame_times = false
 trace_audio_frames = false
 trace_mic_device_requests = false
+trace_guitar_input = false
 # Windows default recording device exposed as an Xbox 360 USB microphone.
 virtual_microphone = true
 virtual_microphone_port = 0
@@ -34,6 +35,7 @@ windows_audio = true
 audio_render_pacing = true
 
 keyboard_guitar = true
+guitar_tap_mode = false
 mnk_mouse = false
 keybind_a = "1,Space"
 keybind_b = "2,Backspace"
