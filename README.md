@@ -27,7 +27,7 @@ It builds upon the original work by **Mercurialw0rld**, with additional developm
 | Guitar gameplay | Working |
 | Bass gameplay | Working |
 | Drum gameplay | Working |
-| Microphone and vocal pitch detection | Working (Read known issues)| 
+| Microphone and vocal pitch detection | Working | 
 | Story Mode | Working |
 | Quickplay | Working |
 | Multiplayer | Working |
@@ -91,7 +91,8 @@ The game currently has a timing issue above 60 FPS. Running at higher frame rate
 
 Vocal input latency may be noticeable depending on the microphone and audio device being used. Thats because, translating low-level Xbox 360 audio/USB calls through Windows mixer buffers introduces unavoidable I/O latency. Since this relies on statically recompiled binaries, a root-level fix requires deep reverse engineering of the real-time DSP pipeline, **though we will work on minimizing this delay in future updates.**
 
-**Workaround:** For the moment, i recommend playing Vocals on Easy with a low gain (you can change it in the options) so it's playable and not frustrating—at least for now.
+**Workaround:** In v1.3.2, this is mostly resolved.
+
 </details>
 
 <details>
